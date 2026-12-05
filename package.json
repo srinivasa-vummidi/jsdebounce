@@ -1,0 +1,29 @@
+{
+  "name": "jsdebounce",
+  "version": "1.0.0",
+  "description": "JS Debounce Example",
+  "keywords": [
+    "JS",
+    "Debounce"
+  ],
+  "homepage": "https://github.com/srinivasa-vummidi/jsdebounce#readme",
+  "bugs": {
+    "url": "https://github.com/srinivasa-vummidi/jsdebounce/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/srinivasa-vummidi/jsdebounce.git"
+  },
+  "license": "ISC",
+  "author": "Srinivasa Vummidi",
+  "type": "module",
+  "scripts": {
+    "test": "test",
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4",
+    "typescript": "^7.0.2"
+  }
+}
